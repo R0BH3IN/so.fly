@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>so.fly is for sale</title>
+<meta name="description" content="The domain so.fly is for sale. Five letters, two words, one phrase. Make an offer.">
+<meta property="og:title" content="so.fly is for sale">
+<meta property="og:description" content="Five letters, two words, one phrase. Make an offer.">
+<style>
+:root{
+  --background:#fff;--foreground:#09090b;--muted:#f4f4f5;--muted-foreground:#71717a;
+  --border:#e4e4e7;--primary:#18181b;--primary-foreground:#fafafa;--radius:6px;
+  --pad:clamp(20px,4vw,64px);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--background);color:var(--foreground);line-height:1.5;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  -webkit-font-smoothing:antialiased}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
+  outline:2px solid var(--foreground);outline-offset:2px}
+
+.hero{min-height:100vh;min-height:100svh;padding:var(--pad);display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.status{font-size:clamp(18px,2vw,26px);font-weight:600;letter-spacing:-.01em}
+h1{font-size:clamp(88px,31vw,620px);font-weight:800;line-height:.95;letter-spacing:-.06em;margin-left:-.04em;white-space:nowrap}
+.foot{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.foot p{font-size:clamp(18px,2vw,26px);color:var(--muted-foreground);max-width:26ch;line-height:1.35}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;border:0;
+  border-radius:var(--radius);background:var(--primary);color:var(--primary-foreground);
+  font:600 18px/1 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#27272a}
+.btn:disabled{opacity:.6;cursor:default}
+
+.why{padding:clamp(64px,10vw,160px) var(--pad);background:var(--muted)}
+.why h2,.offer h2{font-size:clamp(40px,7vw,112px);font-weight:800;line-height:1;letter-spacing:-.045em;text-wrap:balance}
+.why h2{max-width:13ch}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:40px clamp(32px,5vw,80px);margin-top:clamp(48px,7vw,104px)}
+.points h3{font-size:24px;font-weight:700;letter-spacing:-.02em;margin-bottom:8px}
+.points p{font-size:18px;color:#52525b;max-width:34ch}
+
+.offer{padding:clamp(64px,10vw,160px) var(--pad);display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:start}
+.offer .lead{font-size:20px;color:var(--muted-foreground);margin-top:24px;max-width:36ch}
+form{display:grid;gap:20px}
+label{display:grid;gap:8px;font-size:15px;font-weight:600}
+label span{font-weight:400;color:var(--muted-foreground)}
+input,textarea{width:100%;border:0;border-radius:var(--radius);background:var(--muted);color:var(--foreground);
+  font:400 18px/1.4 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;padding:15px 16px}
+textarea{min-height:112px;resize:vertical}
+.hint,.mail{font-size:16px;color:var(--muted-foreground)}
+.mail{margin-top:16px;overflow-wrap:anywhere}
+.mail a{color:var(--foreground);font-weight:600}
+.msg{font-size:16px;font-weight:600;overflow-wrap:anywhere}
+.msg:empty{display:none}
+
+footer{padding:0 var(--pad) var(--pad);font-size:15px;color:var(--muted-foreground)}
+@media(max-width:800px){.offer{grid-template-columns:1fr}.foot .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <p class="status">This domain is for sale</p>
+  <h1>so.fly</h1>
+  <div class="foot">
+    <p>Five letters. Two words. Already a phrase people say.</p>
+    <a class="btn" href="#offer">Make an offer</a>
+  </div>
+</header>
+
+<main>
+  <section class="why">
+    <h2>The name is the compliment.</h2>
+    <div class="points">
+      <div><h3>Reads as one phrase</h3><p>The dot falls exactly between the words. The whole address is the brand, with no .com tacked on.</p></div>
+      <div><h3>Easy to pass on</h3><p>Say it once and people can type it. Short enough for a label, a cap, a tail fin or a bio.</p></div>
+      <div><h3>Room to grow</h3><p>It suits fashion, sneakers, music, travel, drones or aviation, and doesn't lock you into any of them.</p></div>
+    </div>
+  </section>
+
+  <section class="offer" id="offer">
+    <div>
+      <h2>Make an offer.</h2>
+      <p class="lead">Tell me what so.fly is worth to you. Your offer goes straight to the owner.</p>
+      <p class="mail">Or write to <a href="mailto:so.fly.78ctto@bumpmail.io?subject=Offer%20for%20so.fly">so.fly.78ctto@bumpmail.io</a></p>
+    </div>
+
+    <div>
+      <form>
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+        <label><div>Phone <span>(optional)</span></div><input type="tel" name="phone" autocomplete="tel"></label>
+        <label>Your offer in USD<input name="offer" inputmode="numeric" placeholder="$" required></label>
+        <label><div>Message <span>(optional)</span></div><textarea name="message"></textarea></label>
+        <button class="btn" type="submit">Send offer</button>
+        <p class="hint">Opens your email app with the offer filled in.</p>
+        <p class="msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>so.fly</footer>
+
+<script>
+const form=document.querySelector('form'),msg=form.querySelector('.msg');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const d=new FormData(form),v=k=>(d.get(k)||'').trim();
+  const body=['Name: '+v('name'),'Email: '+v('email'),'Phone: '+(v('phone')||'-'),
+    'Offer (USD): '+v('offer'),'Message: '+(v('message')||'-')].join('\r\n');
+  location.href='mailto:so.fly.78ctto@bumpmail.io?subject='+encodeURIComponent('Offer for so.fly')+'&body='+encodeURIComponent(body);
+  msg.textContent="Press send in your email app to finish. If it didn't open, write to so.fly.78ctto@bumpmail.io.";
+});
+</script>
+</body>
+</html>
